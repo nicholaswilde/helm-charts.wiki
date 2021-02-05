@@ -7,3 +7,4 @@ Welcome to the helm-charts wiki!
   * [Publish Chart](./Publish-Chart)
 * [Troubleshooting](./Troubleshooting)
   * [Ingress](./Ingress)
+* [FAQ](./FAQ)
