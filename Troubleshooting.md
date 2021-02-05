@@ -1,1 +1,2 @@
-Troubleshoot a chart.
+* [Troubleshooting](./Troubleshooting)
+  * [Ingress](./Ingress)
