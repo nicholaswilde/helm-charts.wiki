@@ -5,3 +5,4 @@ Welcome to the helm-charts wiki!
   * [Create Chart](./Create-Chart)
   * [Update Chart](./Update-Chart)
 * [Troubleshooting](./Troubleshooting)
+  * [Ingress](./Ingress)
