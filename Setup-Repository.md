@@ -1,0 +1,1 @@
+How to setup the repository to work with Artifacthub.io.
