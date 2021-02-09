@@ -1,5 +1,4 @@
-* [Troubleshooting](./Troubleshooting)
-  * [Ingress](./Ingress)
+## 502 Bad Gateway
 
 ## CrashLoopBackOff
 
