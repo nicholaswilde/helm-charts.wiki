@@ -9,4 +9,4 @@ $ kubectl get service --namespace kube-system
 NAME                 TYPE           CLUSTER-IP     EXTERNAL-IP     PORT(S)                      AGE
 traefik              LoadBalancer   10.43.103.59   192.168.1.203   80:31457/TCP,443:30202/TCP   52d
 ```
-The ingress host will then be `chartname.192.168.1.203.nip.io`.
+The ingress `host` will then be `chartname.192.168.1.203.nip.io`.
