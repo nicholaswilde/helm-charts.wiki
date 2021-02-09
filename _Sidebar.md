@@ -6,6 +6,7 @@
   * [Update Chart](./Update-Chart)
   * [Test Chart](./Test-Chart)
   * [Publish Chart](./Publish-Chart)
+  * [helm-docs](./helm-docs)
 * [Troubleshooting](./Troubleshooting)
   * [Ingress](./Ingress)
 * [FAQ](./FAQ)
