@@ -14,4 +14,4 @@ podAnnotations:
 ...
 ```
 
-**Note:** These charts do not have `keel` specific yaml entries so the [helm example from keel](https://keel.sh/docs/#helm) will not work. See (#3).
+**Note:** These charts do not have `keel` specific yaml entries so the [helm example from keel](https://keel.sh/docs/#helm) will not work. See [#3](https://github.com/nicholaswilde/helm-charts/issues/3).
