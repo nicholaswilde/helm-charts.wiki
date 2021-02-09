@@ -15,6 +15,13 @@ probes:
 
 ## 502 Bad Gateway
 
+If you receive a 502 Bad Gateway error when trying to view the ingress webpage, this is most likely due to the fact that your pod hasn't finished starting.
+
+```bash
+# Check the status of your pod.
+$ kubectl get pods -n chartnamespace
+```
+
 ## CrashLoopBackOff
 
 Often times the CrashLoopBackOff error is generated because the chart image is not compatible with the cluster architecture.
