@@ -19,5 +19,6 @@ My cluster is a [Turing Pi](https://turingpi.com/) cluster running [k3s](https:/
   * [Test Chart](./Test-Chart)
   * [Publish Chart](./Publish-Chart)
   * [helm-docs](./helm-docs)
+* [Tips & Tricks](./Tips-&-Tricks)
 * [Troubleshooting](./Troubleshooting)
 * [FAQ](./FAQ)
