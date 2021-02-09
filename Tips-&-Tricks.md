@@ -19,7 +19,7 @@ The `watch` command can be used to watch the status of your kubernetes cluster a
 
 ```bash
 $ watch kubectl get pods -n chartnamespace
-Every 2.0s: kubectl get all                                                                                                                                                                             amd: Tue Feb  9 08:48:43 2021
+Every 2.0s: kubectl get all       amd: Tue Feb  9 08:48:43 2021
 
 NAME                         READY   STATUS    RESTARTS   AGE
 pod/novnc-85c8f5c876-m8rkw   1/1     Running   0          5d10h
