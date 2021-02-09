@@ -27,3 +27,7 @@ chartname   <none>   chartname.192.168.1.203.nip.io   192.168.1.203   80      5d
 ```bash
 $ kubectl edit ingress --namespace chart-namespace
 ```
+
+## Troubleshooting
+
+See [Troubleshooting](./Troubleshooting)
