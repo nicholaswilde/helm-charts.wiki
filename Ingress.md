@@ -21,3 +21,9 @@ $ kubectl get ingress --namespace chart-namespace
 NAME        CLASS    HOSTS                            ADDRESS         PORTS   AGE
 chartname   <none>   chartname.192.168.1.203.nip.io   192.168.1.203   80      5d
 ```
+
+## Update Ingress Host
+
+```bash
+$ kubectl edit ingress --namespace chart-namespace
+```
