@@ -15,6 +15,4 @@ Welcome to the helm-charts wiki!
   * [Publish Chart](./Publish-Chart)
   * [helm-docs](./helm-docs)
 * [Troubleshooting](./Troubleshooting)
-  * [Ingress](./Ingress)
-  * [CrashLoopBackOff](./CrashLoopBackOff)
 * [FAQ](./FAQ)
