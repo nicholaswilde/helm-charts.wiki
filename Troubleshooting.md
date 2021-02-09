@@ -35,5 +35,5 @@ $ kubectl logs pod/chartname-7bd595bf64-nj6vg
 Check the events.
 
 ```bash
-$ kubectl logs pod/chartname-7bd595bf64-nj6vg
+$ kubectl get events -n chartnamespace
 ```
