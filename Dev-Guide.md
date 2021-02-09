@@ -2,4 +2,6 @@
   * [Setup Repository](./Setup-Repository)
   * [Create Chart](./Create-Chart)
   * [Update Chart](./Update-Chart)
+  * [Test Chart](./Test-Chart)
   * [Publish Chart](./Publish-Chart)
+  * [helm-docs](./helm-docs)
