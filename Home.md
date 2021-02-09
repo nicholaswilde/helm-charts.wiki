@@ -9,4 +9,5 @@ Welcome to the helm-charts wiki!
   * [helm-docs](./helm-docs)
 * [Troubleshooting](./Troubleshooting)
   * [Ingress](./Ingress)
+  * [CrashLoopBackOff](./CrashLoopBackOff)
 * [FAQ](./FAQ)
