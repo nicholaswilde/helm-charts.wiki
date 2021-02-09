@@ -45,10 +45,6 @@ $ kubectl rollout restart deployment -n chartnamespace
 Bash aliases may be used to as `kubectl` shortcuts.
 
 ```bash
-# ~/.bashrc may be used instead.
-$ nano ~/.bash_aliases
-
-```bash
 # .bash_aliases
 ...
 if command -v kubectl &> /dev/null; then
