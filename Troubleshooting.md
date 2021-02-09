@@ -15,7 +15,7 @@ probes:
 
 ## 502 Bad Gateway
 
-If you receive a 502 Bad Gateway error when trying to view the ingress webpage, this is most likely due to the fact that your pod hasn't finished starting.
+If you receive a `502 Bad Gateway` error when trying to view the ingress webpage, this is most likely due to the fact that your pod hasn't finished starting.
 
 ```bash
 # Check the status of your pod.
