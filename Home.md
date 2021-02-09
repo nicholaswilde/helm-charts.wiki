@@ -1,5 +1,8 @@
 Welcome to the helm-charts wiki!
 * [Home](./Home)
+* [Deployment](./Deployment)
+  * [Ingress](./Ingress)
+  * [Storage](./Storage)
 * [Integration](./Integration)
   * [Databases](./Databases)
   * [Diun](./Diun)
