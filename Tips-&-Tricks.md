@@ -42,7 +42,7 @@ $ kubectl rollout restart deployment -n chartnamespace
 
 ## Bash Aliases
 
-Bash aliases may be used to as `kubectl` shortcuts.
+[Bash aliases](https://tldp.org/LDP/abs/html/aliases.html) may be used to as `kubectl` shortcuts.
 
 ```bash
 # .bash_aliases
