@@ -11,7 +11,7 @@ probes:
   readiness:
     enabled: false
 ...
-``` 
+```
 
 ## 502 Bad Gateway
 
@@ -37,3 +37,28 @@ Check the events.
 ```bash
 $ kubectl get events -n chartnamespace
 ```
+
+## Missing Common
+
+If you're working locally within the repository and you get the following error:
+
+```bash
+# From within the chart directory
+$ helm install my-chart .
+Error: found in Chart.yaml, but missing in charts/ directory: common
+```
+
+You need to first update the `common` dependency.
+
+```bash
+# From within the chart directory
+$ helm update dependency
+Hang tight while we grab the latest from your chart repositories...
+...Successfully got an update from the "nicholaswilde" chart repository
+Update Complete. ⎈Happy Helming!⎈
+Saving 1 charts
+Downloading common from repo https://nicholaswilde.github.io/helm-charts/
+Deleting outdated charts
+```
+
+See [Testing](../Testing.md)
