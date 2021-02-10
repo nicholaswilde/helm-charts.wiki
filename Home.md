@@ -21,6 +21,7 @@ I also use `chartname` to denote the name of your chart and `chartnamespace` to 
   * [Testing](./Testing)
   * [Publishing](./Publishing)
   * [helm-docs](./helm-docs)
+* [Scripts](./Scripts)
 * [Tips & Tricks](./Tips-&-Tricks)
 * [Troubleshooting](./Troubleshooting)
 * [FAQ](./FAQ)
