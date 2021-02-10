@@ -1,5 +1,11 @@
 ## init.sh
 
+### Requirements
+
+* [yq](https://github.com/mikefarah/yq)
+
+### Usage
+
 ```bash
 $ ./init.sh -h
 Usage: init.sh [-p PORT] [-h|-v] REPOSITORY:TAG
@@ -20,6 +26,13 @@ Options:
 ```
 
 ## update.sh
+
+### Requirements
+
+* [semver-tool](https://github.com/fsaintjacques/semver-tool)
+* [yq](https://github.com/mikefarah/yq)
+
+### Usage
 
 ```bash
 $ ./update -h
