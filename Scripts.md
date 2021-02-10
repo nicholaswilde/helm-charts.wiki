@@ -14,6 +14,11 @@ Options:
   -v              Print script version and exit.
 ```
 
+### Example
+
+```bash
+```
+
 ## update.sh
 
 ```bash
@@ -30,4 +35,21 @@ Optional arguments:
 Options:
   -h                  Print this Help.
   -v                  Print script version and exit.
+```
+
+### Example
+
+```bash
+$ ./update.sh ghcr.io/linuxserver/clarkson:v1.1.2-ls9
+Parsing inputs
+  REPOSITORY:   ghcr.io/linuxserver/clarkson
+  CHART_NAME:   clarkson
+  CHART_PATH:   /home/nicholas/git/helm-charts/charts/clarkson
+  TAG:          v1.1.2-ls9
+  APP_VERSION:  v1.1.2
+  BUMP:         patch
+Doing checks
+Updating Chart.yaml
+  Bumping chart version from 0.1.7 to 0.1.8
+Updating values.yaml
 ```
