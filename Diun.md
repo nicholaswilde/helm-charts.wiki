@@ -1,1 +1,3 @@
-How to integrate my charts with [Diun](https://crazymax.dev/diun/).
+The charts are compatible with [Diun](https://crazymax.dev/diun/)
+
+[Diun](https://crazymax.dev/diun/) can be integrated into these helm charts by simply uncommenting the [Diun specific pod annotations](https://crazymax.dev/diun/providers/kubernetes/#kubernetes-annotations) in the chart. Pod annotations can be added to these charts using the `podAnnotations` key. The reason why the annotations exist in the `common library` is because the Diun chart exists in this repository. See the [common library values.yaml](https://github.com/nicholaswilde/helm-charts/blob/main/charts/common/values.yaml) file.
