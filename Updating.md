@@ -9,7 +9,7 @@
 
 ## Semi Automatic
 
-The [update.sh](https://github.com/nicholaswilde/helm-charts/blob/main/update.sh) script may be used to generate the new chart.
+The [update.sh](./Scripts#updatesh) script may be used to generate the new chart.
 
 1. Run the `update.sh` script from the `helm-charts` directory.
 ```bash
