@@ -13,6 +13,8 @@ Most charts point to a container image that support at least the following archi
 
 Some charts will use container images that point to architecture specific tags but this is avoided whenever possible.
 
+Only released container images are used in charts and so pre-release and beta releases are ignored.
+
 ## Placeholders
 
 I also use `chartname` to denote the name of your chart and `chartnamespace` to denote the name your namespace throughout the wiki. Also, `my-chart` is used to denote the name of your chart deployment.
