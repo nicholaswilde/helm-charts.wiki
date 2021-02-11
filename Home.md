@@ -11,6 +11,8 @@ Most charts point to a container image that support at least the following archi
 
 `armv6` is not supported by most cluster software, such as k3s, therefore `armv6` is not a requirement.
 
+Some charts will use container images that point architecture specific tags but this is avoided when possible.
+
 ## Placeholders
 
 I also use `chartname` to denote the name of your chart and `chartnamespace` to denote the name your namespace throughout the wiki. Also, `my-chart` is used to denote the name of your chart deployment.
