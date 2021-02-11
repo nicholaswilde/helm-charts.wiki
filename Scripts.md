@@ -36,7 +36,7 @@ Options:
 
 ```bash
 $ ./update -h
-Usage: update.sh [<patch>|minor|major] [-h|-v] REPOSITORY:TAG
+Usage: update.sh [-h|-v] REPOSITORY:TAG [<patch>|minor|major]
 Update a helm chart
 
 Mandatory arguments:
