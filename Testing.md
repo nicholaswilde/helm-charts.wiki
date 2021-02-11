@@ -41,3 +41,7 @@ install.go:190: [debug] CHART PATH: helm-charts/charts/chartname
 a bunch of yaml stuff
 ...
 ```
+
+## Troubleshooting
+
+See [Troubleshooting](./Troubleshooting)
