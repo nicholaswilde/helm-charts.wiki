@@ -23,6 +23,18 @@ Options:
 ### Example
 
 ```bash
+$ ./init.sh ghcr.io/nicholaswilde/leantime:2.1.7-ls5
+Parsing arguments
+  REPOSITORY: ghcr.io/nicholaswilde/leantime
+  CHART_NAME: leantime
+  CHART_PATH: /home/nicholas/git/helm-charts/charts/leantime
+  TAG:        2.1.7-ls5
+  PORT:       
+  VERSION:    2.1.7
+Doing checks
+Downloading template
+Updating Chart.yaml
+Updating values.yaml
 ```
 
 ## update.sh
