@@ -2,6 +2,15 @@ Welcome to the helm-charts wiki!
 
 ## Disclaimer
 
-My cluster is a [Turing Pi](https://turingpi.com/) cluster running [k3s](https://k3s.io/) and so this wiki is based off of using [traefik](https://traefik.io/), [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/), and [helm](https://helm.sh/). Also, my charts by default use the `armv7` version of images.
+This repository is geared towards a [Turing Pi](https://turingpi.com/) cluster running [k3s](https://k3s.io/) and so this wiki is based off of using [traefik](https://traefik.io/), [kubectl](https://kubernetes.io/docs/tasks/tools/install-kubectl/), and [helm](https://helm.sh/). Also, these charts by default use the `armv7` version of images.
+
+Most charts point to a container image that support at least the following architectures:
+* `armv7`
+* `arm64`
+* `amd64`
+
+`armv6` is not supported by most cluster software, such as k3s, therefore `armv6` is not a requirement.
+
+## Placeholders
 
 I also use `chartname` to denote the name of your chart and `chartnamespace` to denote the name your namespace throughout the wiki. Also, `my-chart` is used to denote the name of your chart deployment.
