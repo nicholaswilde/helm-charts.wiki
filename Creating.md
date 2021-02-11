@@ -13,7 +13,7 @@
 
 ## Semi Automatic
 
-The [init.sh](https://github.com/nicholaswilde/helm-charts/blob/main/init.sh) script may be used to generate the new chart.
+The [init.sh](./Scripts#initsh) script may be used to generate the new chart.
 
 1. Run the `init.sh` script from the `helm-charts` directory.
 ```bash
