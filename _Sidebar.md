@@ -15,6 +15,7 @@
   * [Publishing](./Publishing)
   * [helm-docs](./helm-docs)
 * [Scripts](./Scripts)
+* [Requests](./Requests)
 * [Tips & Tricks](./Tips-&-Tricks)
 * [Troubleshooting](./Troubleshooting)
 * [FAQ](./FAQ)
