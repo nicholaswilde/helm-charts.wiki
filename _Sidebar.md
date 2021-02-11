@@ -1,4 +1,4 @@
-## ⎈Helm Charts⎈
+## ⎈ Helm Charts ⎈
 * [Home](./Home)
 * [Deployment](./Deployment)
   * [Ingress](./Ingress)
