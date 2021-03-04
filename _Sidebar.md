@@ -19,5 +19,5 @@
 * [Tips & Tricks](./Tips-&-Tricks)
 * [Troubleshooting](./Troubleshooting)
 * [FAQ](./FAQ)
-* [Contributing](https://github.com/nicholaswilde/helm-charts/blob/main/CONTRIBUTING.md)
-* [Code of Conduct](https://github.com/nicholaswilde/helm-charts/blob/main/CODE_OF_CONDUCT.md)
+* [Contributing](https://github.com/nicholaswilde/helm-charts/blob/main/.github/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/nicholaswilde/helm-charts/blob/main/.github/CODE_OF_CONDUCT.md)
