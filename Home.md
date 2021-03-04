@@ -1,4 +1,4 @@
-Welcome to the helm-charts wiki!
+Welcome to the `helm-charts` wiki!
 
 ## Disclaimer
 
