@@ -1,13 +1,13 @@
 ## ⎈ Helm Charts ⎈
 * [Home](./Home)
-* [Deployment](./Deployment)
+* Deployment
   * [Ingress](./Ingress)
   * [Storage](./Storage)
-* [Integration](./Integration)
+* Integration
   * [Databases](./Databases)
   * [Diun](./Diun)
   * [Keel](./Keel) 
-* [Development](./Development)
+* Development
   * [Setup Repository](./Setup-Repository)
   * [Creating](./Creating)
   * [Updating](./Updating)
