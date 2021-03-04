@@ -3,11 +3,11 @@
 * Deployment
   * [Ingress](./Ingress)
   * [Storage](./Storage)
-* Integration
+* Integration 
   * [Databases](./Databases)
   * [Diun](./Diun)
   * [Keel](./Keel) 
-* Development
+* Development 
   * [Setup Repository](./Setup-Repository)
   * [Creating](./Creating)
   * [Updating](./Updating)
